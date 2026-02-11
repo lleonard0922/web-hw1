@@ -1,0 +1,221 @@
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: 'Segoe UI', sans-serif;
+}
+
+
+.site-header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: white;
+    border: 2px solid black;
+}
+
+.logo{
+    font-size: 28px;
+    font-weight: 600;
+    color: black;
+    
+}
+
+.nav-links{
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    text-align: right;
+}
+
+.nav-links a{
+    text-decoration: none;
+    font-size: 16px;
+    color: black;
+    transition: color 0.2s ease;
+    text-align: right;
+}
+
+.nav-links a:hover{
+    color: purple;
+
+}
+
+.nav-button{
+    padding: 12px 26px;
+    background: linear-gradient(135deg, #6c6ce5, #7b7bf0);
+    color: white;
+    border-radius: 999px;
+    font-weight: 600;
+    box-shadow: 0 6px 16px purple(108, 108, 229, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nav-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px purple(108, 108, 229, 0.45);
+}
+
+.image{
+    width:100%;
+    height: 700px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: black;
+    padding-top: 60px;
+}
+
+.image img{
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    margin-top: 0px;
+}
+
+.welcome-text{
+    color:white;
+    margin-top: 30px;
+  font-size: 28px;
+  font-style: italic;
+}
+
+.after-text{
+    color:white;
+    margin-top: 40px;
+    font-size: 20px;
+    font-style: italic;
+
+}
+
+.about-header{
+    font-style: sans-serif;
+    font-size: 50px;
+    margin-top: 20px;
+    color: black;
+    text-align: center;
+}
+
+.about-picture{
+    width:100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 250px;
+    padding-left: 130px;
+    padding-top: 30px;
+
+}
+
+.about-picture img{
+    width: 250px;
+    height: auto;
+
+}
+
+.coursework{
+    width:100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: goldenrod;
+    padding-top: 100px;
+    margin-top: 120px;
+}
+
+.coursework-header{
+    font-style: sans-serif;
+    font-size: 50px;
+    margin-top: 0px;
+    color: black;
+    text-align: center;
+}
+
+.image-box{
+    width: 500px;
+    height: auto;
+    border: 5px solid black;
+    overflow: hidden;
+    display:flex;
+    justify-content: flex-start;
+    flex-direction: row;
+    align-items: center;
+}
+
+.image-box img{
+    width: 100%;
+    height: 100%;
+    object-fit:cover;
+
+}
+
+.box-container{
+  display: flex;
+  flex-direction: row;      
+  justify-content: center;  
+  align-items: flex-start;  
+  gap: 40px;                
+}
+
+
+.box{
+    width: auto;
+    height: auto;
+    border:5px solid white;
+    padding:10px;
+     text-align: center;
+}
+
+.interests{
+    width:100%;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: black;
+    padding-top: 0px;
+    margin-top: 20px;
+    color:white;
+}
+
+.contact{
+    width:100%;
+    height: 700px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: white;
+    padding-top: 100px;
+    margin-top: 120px;
+}
+
+.contact-header{
+    font-style: sans-serif;
+    font-size: 50px;
+    margin-top: 0px;
+    color: black;
+    text-align: center;
+}
+
+.contact-box{
+    width: auto;
+    height: auto;
+    border:5px solid black;
+    padding:10px;
+     text-align: center;
+}
+
